@@ -13,5 +13,24 @@
       <pubDate>2026-07-04 12:00:00</pubDate>
     </item>
 
+    <item>
+      <title>"Audio but no video" - known Flatpak codec issue (fix inside)</title>
+      <description>If video plays audio but shows no picture, your system's codecs-extra Flatpak extension was likely removed by a cleanup operation (flatpak uninstall --unused, KDE Discover cleanup, or an automatic manager). This is a known Flatpak issue, not a Jasmine bug.
+
+First try this - it usually fixes it with no further action needed:
+  flatpak update
+or remove and reinstall Jasmine:
+  flatpak uninstall io.github.alamahant.Jasmine
+  flatpak install flathub io.github.alamahant.Jasmine
+
+If the problem persists, install and pin the codec extension manually:
+  flatpak install flathub org.freedesktop.Platform.codecs-extra//25.08-extra
+  flatpak pin org.freedesktop.Platform.codecs-extra//25.08-extra
+
+Details: https://github.com/flatpak/flatpak/issues/6820</description>
+      <link>https://github.com/flatpak/flatpak/issues/6820</link>
+      <pubDate>2026-12-24 12:00:00 +0000</pubDate>
+    </item>
+
   </channel>
 </rss>
