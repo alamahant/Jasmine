@@ -507,6 +507,8 @@ private slots:
     void onHistoryEnabled(QWebEngineView* view);
     void openFolder();
     void showDenoHelpDialog();
+private:
+    QMenu* viewMenu = nullptr;
 
 };
 

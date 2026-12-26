@@ -304,7 +304,9 @@ MainWindow::MainWindow(QWidget *parent)
 
 
         });
-
+    showUrlBarAction->setText("Always Show Url Bar in Webview");
+    viewMenu->addSeparator();
+    viewMenu->addAction(showUrlBarAction);
 
 }
 
@@ -1480,7 +1482,7 @@ QString MainWindow::getWebsitesFilePath() {
 void MainWindow::createMenus() {
     QMenu* fileMenu = menuBar()->addMenu("File");
     QMenu* editMenu = menuBar()->addMenu("Edit");
-    QMenu* viewMenu = menuBar()->addMenu("View");
+    viewMenu = menuBar()->addMenu("View");
     QMenu* navigateMenu = menuBar()->addMenu("Navigate");
     QMenu* sessionMenu = menuBar()->addMenu("Sessions");
     QMenu* toolsMenu = menuBar()->addMenu("Tools");
